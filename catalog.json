@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release": "v0.1.0",
+  "animations": [
+    {
+      "id": "quaternius.sword-slash",
+      "title": "Sword Slash",
+      "category": "combat/sword",
+      "author": "Quaternius",
+      "rig": "UAL",
+      "license": "CC0-1.0",
+      "source_url": "https://kinemiq.app/animations/sword-slash/",
+      "source_clip": "Sword - slash",
+      "format": "glb",
+      "asset": "quaternius-sword-slash.glb",
+      "bytes": 2540892,
+      "sha256": "1352217b7883ff924cfd424b53b8855dcc0f7c231df8799d8cbddad5e1e77174",
+      "branch": "codex/sword-slash",
+      "download_url": "https://raw.githubusercontent.com/RavenHex-lab/animation-catalog/ab2be8537867c6fb892d64908558128ad83d8f77/quaternius-sword-slash.glb"
+    },
+    {
+      "id": "kaykit.melee-1h-slice-diagonal",
+      "title": "Melee 1H Attack Slice Diagonal",
+      "category": "combat/sword",
+      "author": "Kay Lousberg",
+      "rig": "KayKit Rig Medium",
+      "license": "CC0-1.0",
+      "source_url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "source_clip": "Melee_1H_Attack_Slice_Diagonal",
+      "format": "glb",
+      "asset": "kaykit-melee-1h-slice-diagonal.glb",
+      "bytes": 858276,
+      "sha256": "92195eb2e6a725476ca17276774b03c886403ac5ca891a42cf663d70bac30529",
+      "branch": "codex/kaykit-slice-diagonal",
+      "download_url": "https://raw.githubusercontent.com/RavenHex-lab/animation-catalog/9153c69662ac74af7b43a5168f5550b4cbc91864/kaykit-melee-1h-slice-diagonal.glb"
+    }
+  ]
+}
